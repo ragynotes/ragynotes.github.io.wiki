@@ -25,11 +25,23 @@ clone repo to local machine
 git clone https://github.com/ragynotes/ragynotes.github.io.git
 ```
 
-# differences between fresh clone and my local environment
+## differences between fresh clone and my local environment
+
+### submodules
 
 - currently this does not include submodule for the theme so site will not build correctly ([add zen theme as submodule · Issue #11](https://github.com/ragynotes/ragynotes.github.io/issues/11))
+
+
+### PDFs
+
 - all `pdf`s have been added to `.gitignore` to prevent file size issues; this will have to be addressed properly later on ([large files (pdfs) · Issue #12](https://github.com/ragynotes/ragynotes.github.io/issues/12))
+
+### zotero library 
+
 - I have not yet completed information on how to mirror the zotero set up in such a way that anyone but myself can really do this ([create consistent workflow for moving items from zotero to hugo · Issue #8](https://github.com/ragynotes/ragynotes.github.io/issues/8))
+
+
+
 
 # hugo
 
