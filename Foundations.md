@@ -1,5 +1,3 @@
-# Foundation
-
 ## how the site runs
 
 the actual site itself uses:
