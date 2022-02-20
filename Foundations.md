@@ -43,3 +43,9 @@ set up a live reloading server to run locally
 hugo serve --buildDrafts
 ```
 
+
+## theming customizations
+
+# templates
+
+making changes to theme, must read: [add zen theme as submodule · Issue #11](https://github.com/ragynotes/ragynotes.github.io/issues/11)
