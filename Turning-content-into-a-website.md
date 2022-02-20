@@ -2,7 +2,7 @@
 
 ## markdown
 
-- do not open these markdown files in typora or other WYSIWYG editor as it screws them up.
+- do not open these markdown files in typora or other WYSIWYG editor as it screws them up. See [hugo vs typora yaml · Issue #23](https://github.com/ragynotes/ragynotes.github.io/issues/23)
 
 # create page 
 
