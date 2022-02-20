@@ -1,1 +1,25 @@
-.
+.## adding and editing content
+
+### markdown
+
+- do not open these markdown files in typora or other WYSIWYG editor as it screws them up.
+
+### create page 
+
+- use `hugo new` for generic
+
+```bash
+hugo new About/site-development.md
+```
+
+#### create page with special document template
+
+uses archetypes ([docs](https://gohugo.io/content-management/archetypes/)) to create the entire folder required
+
+```sh
+hugo new --kind document content/Collected-Documents/document-title
+```
+
+- the folder "JunkPages" is never built with the site, so use for experiments [is this true?]
+- archetype is defined in `ragynotes.github.io/archetypes/document`
+
