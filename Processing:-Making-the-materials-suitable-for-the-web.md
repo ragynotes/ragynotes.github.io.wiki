@@ -2,6 +2,14 @@
 
 - Instructive: [How to OCR or re OCR PDFs or create PDFs · Issue #9](https://github.com/ragynotes/ragynotes.github.io/issues/9)
 
+# `YAML`
+
+[How do you do block comments in YAML?](https://stackoverflow.com/questions/2276572/how-do-you-do-block-comments-in-yaml): has this [interesting approach](https://stackoverflow.com/a/50037498)
+
+# Including images
+
+see [instructions at theme repo](https://github.com/frjo/hugo-theme-zen#figure-and-img)
+
 # obtaining files from zotero (experimental)
 
 This ought to be faster: [make zotero do most of the work generating the page components · Issue #19](https://github.com/ragynotes/ragynotes.github.io/issues/19)
