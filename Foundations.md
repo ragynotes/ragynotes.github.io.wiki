@@ -43,9 +43,23 @@ set up a live reloading server to run locally
 hugo serve --buildDrafts
 ```
 
+# Publishing: building site to deploy
 
-## theming customizations
+delete previous `docs/` to avoid problems, then build site to the docs folder (from where it is published)
 
-# templates
+if you do not have `trash-cli` installed locally, change to `rm -r` or whatever you do to delete stuff 
+
+```sh
+trash docs && hugo
+```
+
+then push back to github
+
+
+-------------------
+
+# theming customizations
+
+## templates
 
 making changes to theme, must read: [add zen theme as submodule · Issue #11](https://github.com/ragynotes/ragynotes.github.io/issues/11)
