@@ -2,7 +2,7 @@
 
 the actual site itself uses:
 
-- `hugo`
+- `hugo` [Install Hugo](https://gohugo.io/getting-started/installing/) - available via package managers
   - base theme: [frjo/hugo-theme-zen: A fast and clean Hugo theme with css-grid and Hugo pipes support](https://github.com/frjo/hugo-theme-zen) 
   - customizations tracked in forked repo: [ragynotes/hugo-theme-zen](https://github.com/ragynotes/hugo-theme-zen/)
 - `git`
